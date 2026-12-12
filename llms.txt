@@ -1,0 +1,22 @@
+# DC's Auto & Powdercoating
+
+Powder coating, auto repair, and vehicle and boat sales.
+
+- Address: 12281 Hwy 105 E, Conroe, TX 77306 (Cut and Shoot area)
+- Phone: (936) 756-6680
+- Hours: Mon, Wed, Thu, Fri 9 AM-5 PM; Tue, Sat, Sun closed
+- Google profile: https://www.google.com/maps?cid=7090299197100011635
+- Facebook: https://www.facebook.com/profile.php?id=61556653001818
+- Rating: 4.4 stars, 18 Google reviews
+
+## Pages
+- https://rgwebd.github.io/dcsautodemo/about.html
+- https://rgwebd.github.io/dcsautodemo/area-conroe.html
+- https://rgwebd.github.io/dcsautodemo/area-cut-and-shoot.html
+- https://rgwebd.github.io/dcsautodemo/contact.html
+- https://rgwebd.github.io/dcsautodemo/gallery.html
+- https://rgwebd.github.io/dcsautodemo/index.html
+- https://rgwebd.github.io/dcsautodemo/service-auto-boat-sales.html
+- https://rgwebd.github.io/dcsautodemo/service-auto-repair.html
+- https://rgwebd.github.io/dcsautodemo/service-powder-coating.html
+- https://rgwebd.github.io/dcsautodemo/services.html
